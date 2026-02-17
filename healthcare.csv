@@ -1,0 +1,4 @@
+patient_id,age,disease,cost
+1,45,Diabetes,5000
+2,60,Heart Disease,12000
+3,30,Flu,1000
